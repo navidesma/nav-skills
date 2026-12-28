@@ -1,3 +1,3 @@
-# My Personally used skills
+# My Personal Skills
 
-just some agent skills that i use everyday.
+Just some agent skills that I use every day
