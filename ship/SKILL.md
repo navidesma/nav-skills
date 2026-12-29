@@ -1,17 +1,14 @@
 ---
 name: ship
-description: Update relevant documentation, commit changes, and push to the remote repository.
+description: Finalize the intended changes, update relevant documentation where necessary, commit, and push to the configured remote.
 ---
 
-Finalize the current changes for delivery.
+Finalize the current authorized changes for delivery.
 
-- Review all pending changes.
-- Update relevant documentation where necessary.
-- Ensure documentation accurately reflects the implementation.
-- Avoid unnecessary documentation changes.
-- Create meaningful Git commits following project conventions.
-- Push the commits to the configured remote and branch.
-- Verify that the push succeeded.
-- Report the commit hashes and any remaining blockers.
+- Review pending changes and identify the intended commit scope. Preserve unrelated work; ask only when the intended inclusion of changes is materially ambiguous.
+- Update relevant documentation and project memory where necessary to accurately reflect the implementation. Avoid documentation audits, redundant updates, and unrelated changes.
+- Honor applicable required checks and address delivery blockers proportionally. Reuse current relevant verification evidence; do not restart a full quality check or make unrelated improvements.
+- Create meaningful Git commits following project conventions. Push to the configured intended remote and branch, then verify the push succeeded.
+- Report commit hashes, push status, and any remaining blockers in TL;DR form.
 
-Do not force-push or rewrite Git history.
+Do not force-push, rewrite Git history, or start a release unless separately requested. Do not silently include changes outside the authorized delivery scope.
