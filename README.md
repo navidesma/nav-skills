@@ -75,11 +75,30 @@ The plan is a living agreement. If a consequential decision arises during implem
 
 `qc` fixes scoped defects rather than performing a broad refactor. `ship` is an explicit delivery step that commits and pushes changes; invoke it only when you intend to publish those changes to the remote.
 
-## Working with AGENTS.md
+## Global AGENTS.md
 
-The skills work alongside your existing project and global instructions. Use `AGENTS.md` to establish lasting engineering principles, project constraints, validation requirements, and communication preferences. Use the skills to define the workflow for the task at hand.
+Both versions carry the same core methodology for bounded autonomy, ambitious outcomes, scope discipline, engineering simplicity, proportional effort, continuous consultation, and verification. Either version works alongside the same nav-skills and your project-specific guidance.
 
-The skills are instruction-only; they do not require a separate runtime or service. Their effectiveness depends on the agent's capabilities, reasoning, permissions, and adherence to instructions. They guide behavior rather than enforce it programmatically.
+| Version | Use | Policy |
+| --- | --- | --- |
+| [Public](public/AGENTS.md) | Recommended for general adoption. Official nav-bench experiments pin this version. | Keeps live secrets out of Git. Follows the project's toolchain and release procedures. |
+| [Personal](personal/AGENTS.md) | The author's original global V2 instructions, preserved verbatim at introduction. | Requires tracking project secrets in Git and sets personal toolchain and release defaults. |
+
+### Install either version
+
+1. Open your chosen file, download it, and copy it into your Codex home as `AGENTS.md`. The default destination is `~/.codex/AGENTS.md`. With a custom `CODEX_HOME`, copy it to that directory. Both variants already have the correct filename.
+2. If you already have global guidance, back it up or merge the rules you want. Check for an `AGENTS.override.md` in the same directory, which takes precedence in Codex.
+3. Start a new session and confirm it picked up the expected guidance. Keep repository-specific instructions in the project's own `AGENTS.md`. [Codex instruction discovery](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+
+The skills install separately using the [installation steps above](#installation).
+
+### Security implications
+
+Both files contain policy text. The personal policy directs an agent to put live credentials, signing keys, and other secrets under Git tracking. Even in a private repository, anyone who can read the relevant history may recover those values. Copies can persist in clones, backups, and CI workspaces after the file is deleted. Exposure of a live secret generally requires revoking or rotating it. Choose the public version for shared repositories and whenever credentials must stay outside version control.
+
+### Maintaining both versions
+
+Treat both variants as first-class. Apply changes to the shared methodology to both files in the same pull request and review the diff between them. Keep the intentional differences in credential handling, toolchain defaults, and publication policy.
 
 ## Inspiration
 
